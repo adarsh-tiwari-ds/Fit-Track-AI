@@ -5,3 +5,5 @@ matplotlib
 seaborn
 PyMySQL
 openpyxl
+
+gunicorn
