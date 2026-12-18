@@ -1,0 +1,31 @@
+﻿.venv/
+__pycache__/
+*.py[cod]
+.env
+*.log
+.idea/
+.vscode/
+
+# Backup files
+*.backup
+*.before_insights
+app_backup.py
+app_before_ml_integration.py
+
+# Local generated data
+data/
+models/
+
+# Project backups
+*backup*.py
+*.backup
+*.before_insights
+
+# Personal and generated data
+data/
+models/
+reports/charts/
+reports/*_data.csv
+reports/*_report.txt
+static/*.png
+
