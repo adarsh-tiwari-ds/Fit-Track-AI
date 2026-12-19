@@ -29,3 +29,9 @@ reports/*_data.csv
 reports/*_report.txt
 static/*.png
 
+
+*.pem
+*.crt
+*.key
+
+*.sql
