@@ -7,3 +7,5 @@ PyMySQL
 openpyxl
 
 gunicorn
+
+python-dotenv

@@ -35,3 +35,6 @@ static/*.png
 *.key
 
 *.sql
+
+# User-specific generated charts
+static/user_charts/

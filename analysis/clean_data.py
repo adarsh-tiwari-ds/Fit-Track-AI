@@ -2,8 +2,11 @@ import pandas as pd
 from analysis.load_data import load_fitness_data
 
 
-def clean_fitness_data():
-    df = load_fitness_data()
+def clean_fitness_data(user_id):
+    if user_id is None:
+        raise ValueError("A valid user_id is required.")
+
+    df = load_fitness_data(user_id)
 
     if df is None:
         return None
@@ -45,4 +48,4 @@ def clean_fitness_data():
 
 
 if __name__ == "__main__":
-    clean_fitness_data()
+    print("Call clean_fitness_data(user_id) with an authenticated user ID.")
