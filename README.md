@@ -226,3 +226,25 @@ BCA Student | Aspiring Data Scientist
 
 Built with Python, Data Science and Machine Learning.
 
+
+---
+
+## 🚀 Live Demo
+
+### FitTrack AI – Fitness Analytics & Machine Learning Dashboard
+
+Experience the live application:
+
+👉 [Open FitTrack AI Live Website](https://fit-track-ai-7hbl.onrender.com)
+
+**Key Features:**
+- User Authentication & Secure Login
+- Fitness Tracking Dashboard
+- Interactive Data Visualizations
+- Weekly & Monthly Reports
+- Machine Learning Model Comparison
+- Weight Prediction Analysis
+- CSV & Excel Data Export
+
+**Tech Stack:** Python, Flask, MySQL, TiDB Cloud, Pandas, NumPy, Matplotlib, Machine Learning.
+
